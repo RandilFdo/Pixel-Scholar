@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sithu</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="monster">Monster</string>
+    <string name="friends">Friends</string>
+    <string name="shop">Shop</string>
+    <string name="study_timer">Study Timer</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="reset">Reset</string>
+    <string name="your_progress">Your Progress</string>
+    <string name="level">Level</string>
+    <string name="xp">XP</string>
+    <string name="next_level">Next Level</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="longest_streak">Longest Streak</string>
+    <string name="coins">Coins</string>
+    <string name="your_monster">Your Monster</string>
+    <string name="evolution_progress">Evolution Progress</string>
+    <string name="max_evolution_reached">Max Evolution Reached!</string>
+    <string name="your_friend_code">Your Friend Code</string>
+    <string name="add_friend">Add Friend</string>
+    <string name="enter_friend_code">Enter your friend\'s code:</string>
+    <string name="friend_code">Friend Code</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove_friend">Remove friend</string>
+    <string name="no_friends_yet">No friends yet</string>
+    <string name="add_friends_using_codes">Add friends using their friend codes!</string>
+    <string name="your_coins">Your Coins</string>
+    <string name="earn_coins_by_studying">Earn coins by studying!</string>
+    <string name="shop">Shop</string>
+    <string name="buy">Buy</string>
+    <string name="not_enough_coins">Not enough coins</string>
+    <string name="streak_saver_available">Streak Saver Available</string>
+    <string name="use_to_restore_streak">Use to restore a broken streak</string>
+    <string name="use">Use</string>
+</resources>

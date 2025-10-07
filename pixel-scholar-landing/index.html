@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Scholar - Your Ultimate Study Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Pixelated Icons */
+        .pixel-icon {
+            display: inline-block;
+            width: 48px;
+            height: 48px;
+            image-rendering: pixelated;
+            image-rendering: -moz-crisp-edges;
+            image-rendering: crisp-edges;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="pixel-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1 class="pixel-text-gradient">PIXEL SCHOLAR</h1>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-pixel btn-secondary" onclick="scrollToSection('features')">FEATURES</button>
+                <button class="btn-pixel btn-secondary" onclick="scrollToSection('monsters')">MONSTERS</button>
+                <button class="btn-pixel btn-primary" onclick="scrollToSection('login')">GET STARTED</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="parallax-layer parallax-bg">
+            <svg class="parallax-svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                    <pattern id="pixel-pattern" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <rect width="10" height="10" fill="#4a5568" opacity="0.1"/>
+                        <rect width="5" height="5" fill="#2d3748" opacity="0.2"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#pixel-pattern)"/>
+                <circle cx="20" cy="20" r="2" fill="#68d391" opacity="0.3"/>
+                <circle cx="80" cy="30" r="1.5" fill="#f6e05e" opacity="0.4"/>
+                <circle cx="60" cy="70" r="1" fill="#f687b3" opacity="0.3"/>
+                <rect x="10" y="60" width="3" height="3" fill="#63b3ed" opacity="0.2"/>
+                <rect x="70" y="80" width="2" height="2" fill="#9f7aea" opacity="0.3"/>
+            </svg>
+        </div>
+        <div class="parallax-layer parallax-mid">
+            <svg class="parallax-svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+                <polygon points="30,10 40,20 30,30 20,20" fill="#68d391" opacity="0.2"/>
+                <polygon points="70,50 80,60 70,70 60,60" fill="#f6e05e" opacity="0.3"/>
+                <polygon points="50,80 60,90 50,100 40,90" fill="#f687b3" opacity="0.2"/>
+            </svg>
+        </div>
+        <div class="parallax-layer parallax-front">
+            <svg class="parallax-svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+                <circle cx="15" cy="15" r="1" fill="#68d391" opacity="0.6"/>
+                <circle cx="85" cy="25" r="0.8" fill="#f6e05e" opacity="0.7"/>
+                <circle cx="25" cy="85" r="0.6" fill="#f687b3" opacity="0.5"/>
+                <rect x="5" y="40" width="2" height="2" fill="#63b3ed" opacity="0.4"/>
+                <rect x="90" y="70" width="1.5" height="1.5" fill="#9f7aea" opacity="0.5"/>
+            </svg>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">LEVEL UP YOUR STUDY GAME</h1>
+                <p class="hero-subtitle">Transform studying into an epic adventure with Pixel Scholar - the ultimate gamified study companion!</p>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg class="pixel-icon" viewBox="0 0 24 24">
+                                <rect x="4" y="6" width="16" height="12" fill="#4a5568" stroke="#000" stroke-width="1"/>
+                                <rect x="6" y="8" width="12" height="8" fill="#68d391"/>
+                                <rect x="8" y="10" width="8" height="4" fill="#2d3748"/>
+                                <rect x="10" y="2" width="4" height="6" fill="#4a5568" stroke="#000" stroke-width="1"/>
+                                <rect x="11" y="3" width="2" height="4" fill="#fbbf24"/>
+                            </svg>
+                        </div>
+                        <div class="stat-number">10,000+</div>
+                        <div class="stat-label">Students</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg class="pixel-icon" viewBox="0 0 24 24">
+                                <polygon points="12,2 15,8 22,9 17,14 18,21 12,18 6,21 7,14 2,9 9,8" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                                <rect x="10" y="10" width="4" height="2" fill="#fff"/>
+                            </svg>
+                        </div>
+                        <div class="stat-number">4.9/5</div>
+                        <div class="stat-label">Rating</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg class="pixel-icon" viewBox="0 0 24 24">
+                                <polygon points="12,2 8,8 2,8 6,14 4,20 12,16 20,20 18,14 22,8 16,8" fill="#f56565" stroke="#000" stroke-width="1"/>
+                                <rect x="10" y="12" width="4" height="2" fill="#fff"/>
+                                <rect x="11" y="14" width="2" height="2" fill="#fff"/>
+                            </svg>
+                        </div>
+                        <div class="stat-number">50M+</div>
+                        <div class="stat-label">XP Earned</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-pixel btn-primary btn-large" onclick="scrollToSection('login')">START YOUR JOURNEY</button>
+                    <button class="btn-pixel btn-secondary btn-large" onclick="scrollToSection('features')">LEARN MORE</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="monster-showcase">
+                    <img src="public/1st evolution.png" alt="Carrobit" class="monster-sprite" style="image-rendering: pixelated;">
+                    <div class="xp-bar">
+                        <div class="xp-fill" style="width: 75%;"></div>
+                    </div>
+                    <div class="monster-info">
+                        <h3>Carrobit</h3>
+                        <p>Level 3 • 75/100 XP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="parallax-layer parallax-features">
+            <svg class="parallax-svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+                <circle cx="10" cy="20" r="1.5" fill="#68d391" opacity="0.2"/>
+                <circle cx="90" cy="30" r="1" fill="#f6e05e" opacity="0.3"/>
+                <rect x="20" y="70" width="2" height="2" fill="#63b3ed" opacity="0.2"/>
+                <rect x="80" y="80" width="1.5" height="1.5" fill="#9f7aea" opacity="0.3"/>
+            </svg>
+        </div>
+        <div class="container">
+            <h2 class="section-title">WHY CHOOSE PIXEL SCHOLAR?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="pixel-icon" viewBox="0 0 24 24">
+                            <rect x="2" y="4" width="20" height="16" fill="#4a5568" stroke="#000" stroke-width="1"/>
+                            <rect x="4" y="6" width="16" height="12" fill="#2d3748"/>
+                            <rect x="6" y="8" width="4" height="2" fill="#68d391"/>
+                            <rect x="6" y="11" width="4" height="2" fill="#fbbf24"/>
+                            <rect x="6" y="14" width="4" height="2" fill="#f56565"/>
+                            <rect x="11" y="8" width="4" height="2" fill="#63b3ed"/>
+                            <rect x="11" y="11" width="4" height="2" fill="#9f7aea"/>
+                            <rect x="11" y="14" width="4" height="2" fill="#f687b3"/>
+                            <circle cx="8" cy="18" r="1" fill="#68d391"/>
+                            <circle cx="12" cy="18" r="1" fill="#fbbf24"/>
+                            <circle cx="16" cy="18" r="1" fill="#f56565"/>
+                        </svg>
+                    </div>
+                    <h3>GAMIFIED LEARNING</h3>
+                    <p>Turn every study session into an adventure! Earn XP, collect coins, and unlock achievements as you learn.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="pixel-icon" viewBox="0 0 24 24">
+                            <ellipse cx="12" cy="16" rx="8" ry="6" fill="#68d391" stroke="#000" stroke-width="1"/>
+                            <ellipse cx="12" cy="12" rx="6" ry="4" fill="#4a5568"/>
+                            <circle cx="10" cy="10" r="1" fill="#fbbf24"/>
+                            <circle cx="14" cy="10" r="1" fill="#fbbf24"/>
+                            <rect x="11" y="12" width="2" height="2" fill="#2d3748"/>
+                            <polygon points="12,8 10,6 14,6" fill="#68d391" stroke="#000" stroke-width="1"/>
+                            <rect x="8" y="4" width="2" height="4" fill="#68d391"/>
+                            <rect x="14" y="4" width="2" height="4" fill="#68d391"/>
+                        </svg>
+                    </div>
+                    <h3>COLLECT MONSTERS</h3>
+                    <p>Discover and evolve 50+ unique study companions! Each monster has its own personality and powers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="pixel-icon" viewBox="0 0 24 24">
+                            <rect x="2" y="4" width="20" height="18" fill="#f7fafc" stroke="#000" stroke-width="1"/>
+                            <rect x="3" y="5" width="18" height="2" fill="#4a5568"/>
+                            <rect x="3" y="8" width="2" height="2" fill="#f56565"/>
+                            <rect x="6" y="8" width="2" height="2" fill="#68d391"/>
+                            <rect x="9" y="8" width="2" height="2" fill="#fbbf24"/>
+                            <rect x="12" y="8" width="2" height="2" fill="#63b3ed"/>
+                            <rect x="15" y="8" width="2" height="2" fill="#9f7aea"/>
+                            <rect x="18" y="8" width="2" height="2" fill="#f687b3"/>
+                            <rect x="3" y="11" width="2" height="2" fill="#68d391"/>
+                            <rect x="6" y="11" width="2" height="2" fill="#fbbf24"/>
+                            <rect x="9" y="11" width="2" height="2" fill="#63b3ed"/>
+                            <rect x="12" y="11" width="2" height="2" fill="#9f7aea"/>
+                            <rect x="15" y="11" width="2" height="2" fill="#f687b3"/>
+                            <rect x="18" y="11" width="2" height="2" fill="#f56565"/>
+                            <rect x="3" y="14" width="2" height="2" fill="#fbbf24"/>
+                            <rect x="6" y="14" width="2" height="2" fill="#63b3ed"/>
+                            <rect x="9" y="14" width="2" height="2" fill="#9f7aea"/>
+                            <rect x="12" y="14" width="2" height="2" fill="#f687b3"/>
+                            <rect x="15" y="14" width="2" height="2" fill="#f56565"/>
+                            <rect x="18" y="14" width="2" height="2" fill="#68d391"/>
+                        </svg>
+                    </div>
+                    <h3>SMART PLANNING</h3>
+                    <p>Visual calendar with drag-and-drop scheduling. Never miss an exam or deadline again!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="pixel-icon" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10" fill="#f7fafc" stroke="#000" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="8" fill="#2d3748"/>
+                            <rect x="11" y="2" width="2" height="4" fill="#f56565"/>
+                            <rect x="11" y="6" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="8" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="10" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="12" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="14" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="16" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="18" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="20" width="2" height="2" fill="#f56565"/>
+                            <rect x="11" y="22" width="2" height="2" fill="#f56565"/>
+                        </svg>
+                    </div>
+                    <h3>FOCUS TIMER</h3>
+                    <p>Customizable Pomodoro timer with pixel effects. Stay focused and track your productivity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="pixel-icon" viewBox="0 0 24 24">
+                            <rect x="2" y="4" width="20" height="16" fill="#f7fafc" stroke="#000" stroke-width="1"/>
+                            <rect x="4" y="6" width="16" height="2" fill="#4a5568"/>
+                            <rect x="4" y="9" width="12" height="1" fill="#2d3748"/>
+                            <rect x="4" y="11" width="14" height="1" fill="#2d3748"/>
+                            <rect x="4" y="13" width="10" height="1" fill="#2d3748"/>
+                            <rect x="4" y="15" width="16" height="1" fill="#2d3748"/>
+                            <rect x="4" y="17" width="8" height="1" fill="#2d3748"/>
+                            <rect x="4" y="19" width="12" height="1" fill="#2d3748"/>
+                            <rect x="17" y="9" width="2" height="2" fill="#68d391"/>
+                            <rect x="17" y="12" width="2" height="2" fill="#fbbf24"/>
+                            <rect x="17" y="15" width="2" height="2" fill="#f56565"/>
+                        </svg>
+                    </div>
+                    <h3>DIGITAL NOTES</h3>
+                    <p>Organize your study materials with categorized notes, rich text support, and file attachments.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg class="pixel-icon" viewBox="0 0 24 24">
+                            <rect x="8" y="4" width="8" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="6" y="6" width="12" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="4" y="8" width="16" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="2" y="10" width="20" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="2" y="12" width="20" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="4" y="14" width="16" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="6" y="16" width="12" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="8" y="18" width="8" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="10" y="20" width="4" height="2" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                            <rect x="9" y="22" width="6" height="2" fill="#4a5568" stroke="#000" stroke-width="1"/>
+                            <rect x="10" y="24" width="4" height="2" fill="#2d3748" stroke="#000" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h3>ACHIEVEMENTS</h3>
+                    <p>Unlock badges and achievements for study milestones. Show off your academic progress!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monsters Section -->
+    <section id="monsters" class="monsters">
+        <div class="container">
+            <h2 class="section-title">MEET YOUR STUDY COMPANIONS</h2>
+            <p class="section-subtitle">Collect and evolve these amazing creatures as you progress in your studies!</p>
+            <div class="monsters-grid">
+                <div class="monster-card">
+                    <img src="public/1st evolution.png" alt="Carrobit" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Carrobit</h3>
+                    <p class="monster-rarity common">COMMON</p>
+                    <p>A sprightly, herb-loving creature with boundless energy!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/2nd evolution.png" alt="Verdibun" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Verdibun</h3>
+                    <p class="monster-rarity common">COMMON</p>
+                    <p>Channels the spirit of nature with vibrant green fur!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/3rd evolution.png" alt="Pixelhop" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Pixelhop</h3>
+                    <p class="monster-rarity common">COMMON</p>
+                    <p>Retro-inspired battler with pixelated charm!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/unrare.png" alt="Dracelix" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Dracelix</h3>
+                    <p class="monster-rarity common">COMMON</p>
+                    <p>Dragon-insect hybrid with translucent wings!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/common.png" alt="Toxisaur" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Toxisaur</h3>
+                    <p class="monster-rarity unrare">UNRARE</p>
+                    <p>Brawny beast with toxic purple hide!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/rare.png" alt="Abyssadon" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Abyssadon</h3>
+                    <p class="monster-rarity rare">RARE</p>
+                    <p>Elemental fusion of land and sea!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/ultra rare.png" alt="Voltwing" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Voltwing</h3>
+                    <p class="monster-rarity ultra-rare">ULTRA RARE</p>
+                    <p>Electric avian with crackling energy wings!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/mystic.png" alt="Crystalis" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Crystalis</h3>
+                    <p class="monster-rarity mystic">MYSTIC</p>
+                    <p>Gemstone guardian with prismatic powers!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/ancient.png" alt="Titanforge" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Titanforge</h3>
+                    <p class="monster-rarity ancient">ANCIENT</p>
+                    <p>Forged in the fires of ancient knowledge!</p>
+                </div>
+                <div class="monster-card">
+                    <img src="public/legendary.png" alt="Stellaris" class="monster-sprite" style="image-rendering: pixelated;">
+                    <h3>Stellaris</h3>
+                    <p class="monster-rarity legendary">LEGENDARY</p>
+                    <p>Cosmic entity born from starlight and wisdom!</p>
+                </div>
+            </div>
+            <div class="monsters-cta">
+                <button class="btn-pixel btn-primary btn-large" onclick="scrollToSection('login')">START COLLECTING</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">WHAT STUDENTS SAY</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Pixel Scholar made studying actually fun! I went from failing to getting straight A's!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg class="pixel-icon" style="width: 32px; height: 32px;" viewBox="0 0 24 24">
+                                <rect x="4" y="6" width="16" height="12" fill="#4a5568" stroke="#000" stroke-width="1"/>
+                                <rect x="6" y="8" width="12" height="8" fill="#68d391"/>
+                                <rect x="8" y="10" width="8" height="4" fill="#2d3748"/>
+                                <rect x="10" y="2" width="4" height="6" fill="#4a5568" stroke="#000" stroke-width="1"/>
+                                <rect x="11" y="3" width="2" height="4" fill="#fbbf24"/>
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Chen</h4>
+                            <p>Computer Science Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The monster collection system is addictive! I study more just to unlock new creatures."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg class="pixel-icon" style="width: 32px; height: 32px;" viewBox="0 0 24 24">
+                                <polygon points="12,2 8,8 2,8 6,14 4,20 12,16 20,20 18,14 22,8 16,8" fill="#f56565" stroke="#000" stroke-width="1"/>
+                                <rect x="10" y="12" width="4" height="2" fill="#fff"/>
+                                <rect x="11" y="14" width="2" height="2" fill="#fff"/>
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <h4>Alex Rodriguez</h4>
+                            <p>Engineering Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Finally, a study app that doesn't feel like work. The pixel art is amazing!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <svg class="pixel-icon" style="width: 32px; height: 32px;" viewBox="0 0 24 24">
+                                <polygon points="12,2 15,8 22,9 17,14 18,21 12,18 6,21 7,14 2,9 9,8" fill="#fbbf24" stroke="#000" stroke-width="1"/>
+                                <rect x="10" y="10" width="4" height="2" fill="#fff"/>
+                            </svg>
+                        </div>
+                        <div class="author-info">
+                            <h4>Emma Thompson</h4>
+                            <p>Art History Student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support">
+        <div class="container">
+            <h2 class="section-title">SUPPORT PIXEL SCHOLAR</h2>
+            <p class="section-subtitle">Help us keep Pixel Scholar free and add amazing new features!</p>
+            <div class="support-content">
+                <div class="support-text">
+                    <h3>Why Support Us?</h3>
+                    <ul>
+                        <li><svg class="pixel-icon" style="width: 16px; height: 16px; margin-right: 8px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Keep the app completely free for students</li>
+                        <li><svg class="pixel-icon" style="width: 16px; height: 16px; margin-right: 8px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Add new monsters and features monthly</li>
+                        <li><svg class="pixel-icon" style="width: 16px; height: 16px; margin-right: 8px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Improve server performance and reliability</li>
+                        <li><svg class="pixel-icon" style="width: 16px; height: 16px; margin-right: 8px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Support student developers like us!</li>
+                    </ul>
+                </div>
+                <div class="support-visual">
+                    <div class="patreon-card">
+                        <div class="patreon-icon">
+                            <svg class="pixel-icon" style="width: 48px; height: 48px;" viewBox="0 0 24 24">
+                                <rect x="2" y="4" width="20" height="16" fill="#ff424d" stroke="#000" stroke-width="2"/>
+                                <rect x="4" y="6" width="16" height="12" fill="#fff"/>
+                                <rect x="6" y="8" width="12" height="2" fill="#ff424d"/>
+                                <rect x="6" y="11" width="8" height="1" fill="#ff424d"/>
+                                <rect x="6" y="13" width="10" height="1" fill="#ff424d"/>
+                                <rect x="6" y="15" width="6" height="1" fill="#ff424d"/>
+                                <rect x="6" y="17" width="8" height="1" fill="#ff424d"/>
+                                <circle cx="16" cy="12" r="3" fill="#ff424d"/>
+                                <rect x="15" y="11" width="2" height="2" fill="#fff"/>
+                            </svg>
+                        </div>
+                        <h3>Become a Patron</h3>
+                        <p>Support us on Patreon and get exclusive perks!</p>
+                        <div class="patreon-tiers">
+                            <div class="tier">
+                                <h4>Student Supporter</h4>
+                                <p class="price">$3/month</p>
+                                <ul>
+                                    <li>Early access to new features</li>
+                                    <li>Exclusive monster variants</li>
+                                    <li>Priority support</li>
+                                </ul>
+                            </div>
+                            <div class="tier">
+                                <h4>Scholar Champion</h4>
+                                <p class="price">$7/month</p>
+                                <ul>
+                                    <li>Everything in Student Supporter</li>
+                                    <li>Custom background themes</li>
+                                    <li>Your name in credits</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://patreon.com/pixelscholar" target="_blank" class="btn-pixel btn-primary btn-large">SUPPORT ON PATREON</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login/Signup Section -->
+    <section id="login" class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <div class="login-content">
+                    <h2 class="section-title">READY TO START YOUR JOURNEY?</h2>
+                    <p class="section-subtitle">Join thousands of students who've transformed their study habits!</p>
+                    
+                    <div class="login-options">
+                        <div class="login-card">
+                            <h3>NEW STUDENT?</h3>
+                            <p>Create your account and start your pixelated study adventure!</p>
+                            <button class="btn-pixel btn-primary btn-large" onclick="startApp('signup')">SIGN UP FREE</button>
+                        </div>
+                        <div class="login-card">
+                            <h3>RETURNING SCHOLAR?</h3>
+                            <p>Welcome back! Continue your journey and check on your monsters.</p>
+                            <button class="btn-pixel btn-secondary btn-large" onclick="startApp('login')">LOG IN</button>
+                        </div>
+                    </div>
+                    
+                    <div class="features-preview">
+                        <h4>WHAT YOU'LL GET:</h4>
+                        <ul>
+                            <li><svg class="pixel-icon" style="width: 32px; height: 32px; margin-right: 12px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Complete study management system</li>
+                            <li><svg class="pixel-icon" style="width: 32px; height: 32px; margin-right: 12px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>50+ unique monsters to collect</li>
+                            <li><svg class="pixel-icon" style="width: 32px; height: 32px; margin-right: 12px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>XP and achievement system</li>
+                            <li><svg class="pixel-icon" style="width: 32px; height: 32px; margin-right: 12px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Calendar and timer tools</li>
+                            <li><svg class="pixel-icon" style="width: 32px; height: 32px; margin-right: 12px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Digital notes and organization</li>
+                            <li><svg class="pixel-icon" style="width: 32px; height: 32px; margin-right: 12px;" viewBox="0 0 24 24"><polygon points="9,16 4,11 6,9 9,12 18,3 20,5" fill="#68d391" stroke="#000" stroke-width="1"/></svg>Try it out for free - No hidden costs!</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="login-visual">
+                    <div class="app-preview">
+                        <img src="public/coin-update.png" alt="Huge Coin" class="huge-coin" style="image-rendering: pixelated;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="pixel-text-gradient">PIXEL SCHOLAR</h3>
+                    <p>Your ultimate study companion</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#features">Features</a>
+                    <a href="#monsters">Monsters</a>
+                    <a href="#login">Get Started</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pixel Scholar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="auth-modal" style="display: none;" data-theme="light">
+        <div class="pixel-card auth-modal-content">
+            <div class="auth-modal-header">
+                <h2 id="authModalTitle" class="pixel-text-gradient auth-title">WELCOME BACK</h2>
+                <button id="closeAuthModal" class="close-btn pixel-border btn-theme-secondary">✕ CLOSE</button>
+            </div>
+            <form id="authForm" class="auth-form">
+                <div class="form-field">
+                    <label class="form-label">EMAIL</label>
+                    <input type="email" id="email" class="form-input pixel-border" placeholder="Enter your email" required>
+                </div>
+                <div class="form-field">
+                    <label class="form-label">PASSWORD</label>
+                    <input type="password" id="password" class="form-input pixel-border" placeholder="Enter your password" required>
+                </div>
+                <div id="confirmPasswordField" class="form-field" style="display: none;">
+                    <label class="form-label">CONFIRM PASSWORD</label>
+                    <input type="password" id="confirmPassword" class="form-input pixel-border" placeholder="Confirm your password" required>
+                </div>
+                <div id="errorMessage" class="error-message pixel-border" style="display: none;"></div>
+                <button type="submit" id="submitBtn" class="submit-btn pixel-border btn-theme-primary">
+                    LOG IN
+                </button>
+            </form>
+            <div class="auth-modal-footer">
+                <p id="switchModeText" class="switch-text">Don't have an account? <button id="switchMode" class="switch-link">Sign up</button></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script type="module" src="firebase-config.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>
