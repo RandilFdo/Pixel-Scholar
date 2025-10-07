@@ -21,6 +21,8 @@ Pixel Scholar is a comprehensive gamified study platform consisting of two main 
 1. **🎮 Main Web App** (`pixel-scholar/`) - A full-featured study companion with monster evolution
 2. **🌐 Landing Page** (`pixel-scholar-landing/`) - Marketing website to showcase the platform
 
+<img width="2559" height="1466" alt="image" src="https://github.com/user-attachments/assets/9778c91d-a79b-4c16-8835-b5de9f3b5017" />
+
 ### 🎯 Core Concept
 
 Transform studying into an engaging adventure where students:
